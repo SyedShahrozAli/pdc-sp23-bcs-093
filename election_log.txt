@@ -1,0 +1,180 @@
+22:39:10.164 node4  | starting ELECTION (current leader=nodeNone)
+22:39:10.164 node4  | *** I am the LEADER (node4) -> send COORDINATOR to all
+22:39:10.164 node4  | send COORDINATOR to node0
+22:39:10.168 node0  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.169 node4  | send COORDINATOR to node1
+22:39:10.170 node1  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.171 node4  | send COORDINATOR to node2
+22:39:10.172 node2  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.172 node0  | starting ELECTION (current leader=node4)
+22:39:10.172 node1  | starting ELECTION (current leader=node4)
+22:39:10.172 node0  | send ELECTION to node1
+22:39:10.172 node1  | send ELECTION to node2
+22:39:10.173 node4  | send COORDINATOR to node3
+22:39:10.174 node3  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.177 node2  | recv ELECTION from node1 -> reply OK
+22:39:10.177 node1  | recv ELECTION from node0 -> reply OK
+22:39:10.178 node2  | starting ELECTION (current leader=node4)
+22:39:10.179 node0  | send ELECTION to node2
+22:39:10.179 node1  | send ELECTION to node3
+22:39:10.179 node2  | send ELECTION to node3
+22:39:10.180 node3  | recv ELECTION from node1 -> reply OK
+22:39:10.180 node2  | recv ELECTION from node0 -> reply OK
+22:39:10.181 node3  | starting ELECTION (current leader=node4)
+22:39:10.181 node3  | send ELECTION to node4
+22:39:10.181 node1  | send ELECTION to node4
+22:39:10.182 node0  | send ELECTION to node3
+22:39:10.183 node4  | recv ELECTION from node1 -> reply OK
+22:39:10.183 node4  | starting ELECTION (current leader=node4)
+22:39:10.184 node4  | *** I am the LEADER (node4) -> send COORDINATOR to all
+22:39:10.184 node4  | send COORDINATOR to node0
+22:39:10.185 node0  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.186 node4  | send COORDINATOR to node1
+22:39:10.186 node3  | recv ELECTION from node0 -> reply OK
+22:39:10.187 node1  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.187 node4  | recv ELECTION from node3 -> reply OK
+22:39:10.187 node0  | send ELECTION to node4
+22:39:10.187 node3  | recv ELECTION from node2 -> reply OK
+22:39:10.188 node4  | recv ELECTION from node0 -> reply OK
+22:39:10.188 node2  | send ELECTION to node4
+22:39:10.187 node4  | starting ELECTION (current leader=node4)
+22:39:10.189 node4  | starting ELECTION (current leader=node4)
+22:39:10.189 node4  | *** I am the LEADER (node4) -> send COORDINATOR to all
+22:39:10.189 node4  | send COORDINATOR to node2
+22:39:10.189 node4  | *** I am the LEADER (node4) -> send COORDINATOR to all
+22:39:10.189 node4  | send COORDINATOR to node0
+22:39:10.191 node4  | recv ELECTION from node2 -> reply OK
+22:39:10.191 node4  | send COORDINATOR to node0
+22:39:10.191 node0  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.191 node2  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.192 node4  | starting ELECTION (current leader=node4)
+22:39:10.193 node4  | send COORDINATOR to node1
+22:39:10.193 node4  | send COORDINATOR to node3
+22:39:10.193 node4  | *** I am the LEADER (node4) -> send COORDINATOR to all
+22:39:10.194 node0  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.194 node4  | send COORDINATOR to node0
+22:39:10.194 node1  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.195 node3  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.196 node0  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.195 node4  | send COORDINATOR to node1
+22:39:10.196 node4  | send COORDINATOR to node2
+22:39:10.197 node4  | send COORDINATOR to node1
+22:39:10.198 node1  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.198 node2  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.199 node1  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.199 node4  | send COORDINATOR to node2
+22:39:10.199 node4  | send COORDINATOR to node3
+22:39:10.200 node4  | send COORDINATOR to node2
+22:39:10.200 node2  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.201 node3  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.201 node2  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.201 node4  | send COORDINATOR to node3
+22:39:10.202 node4  | send COORDINATOR to node3
+22:39:10.202 node3  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.203 node3  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.207 node3  | starting ELECTION (current leader=node4)
+22:39:10.207 node3  | send ELECTION to node4
+22:39:10.207 node4  | recv ELECTION from node3 -> reply OK
+22:39:10.208 node4  | starting ELECTION (current leader=node4)
+22:39:10.208 node4  | *** I am the LEADER (node4) -> send COORDINATOR to all
+22:39:10.208 node4  | send COORDINATOR to node0
+22:39:10.209 node0  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.210 node4  | send COORDINATOR to node1
+22:39:10.210 node1  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.211 node4  | send COORDINATOR to node2
+22:39:10.212 node2  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.212 node4  | send COORDINATOR to node3
+22:39:10.213 node3  | recv COORDINATOR from node4 -> leader is node4
+22:39:10.313 TEST   | cluster of 5 nodes converged: leader = node4 (pids [222248, 222249, 222250, 222251, 222252]) in 1.88s
+22:39:10.313 TEST   | KILLING leader node4 (pid 222252) with SIGKILL
+22:39:13.186 node1  | LEADER node4 DETECTED AS FAILED
+22:39:13.186 node1  | starting ELECTION (current leader=node4)
+22:39:13.186 node1  | send ELECTION to node2
+22:39:13.187 node2  | recv ELECTION from node1 -> reply OK
+22:39:13.187 node2  | starting ELECTION (current leader=node4)
+22:39:13.188 node2  | send ELECTION to node3
+22:39:13.188 node1  | send ELECTION to node3
+22:39:13.189 node3  | recv ELECTION from node2 -> reply OK
+22:39:13.189 node2  | LEADER node4 DETECTED AS FAILED
+22:39:13.189 node3  | starting ELECTION (current leader=node4)
+22:39:13.189 node3  | send ELECTION to node4
+22:39:13.190 node2  | send ELECTION to node4
+22:39:13.190 node3  | recv ELECTION from node1 -> reply OK
+22:39:13.191 node3  | *** I am the LEADER (node3) -> send COORDINATOR to all
+22:39:13.191 node3  | send COORDINATOR to node0
+22:39:13.191 node1  | send ELECTION to node4
+22:39:13.191 node0  | LEADER node4 DETECTED AS FAILED
+22:39:13.191 node0  | starting ELECTION (current leader=node4)
+22:39:13.191 node0  | send ELECTION to node1
+22:39:13.192 node0  | recv COORDINATOR from node3 -> leader is node3
+22:39:13.193 node3  | send COORDINATOR to node1
+22:39:13.193 node1  | recv ELECTION from node0 -> reply OK
+22:39:13.194 node1  | starting ELECTION (current leader=node4)
+22:39:13.194 node1  | send ELECTION to node2
+22:39:13.194 node0  | send ELECTION to node2
+22:39:13.194 node1  | recv COORDINATOR from node3 -> leader is node3
+22:39:13.195 node3  | send COORDINATOR to node2
+22:39:13.195 node2  | recv ELECTION from node0 -> reply OK
+22:39:13.195 node2  | starting ELECTION (current leader=node4)
+22:39:13.196 node2  | send ELECTION to node3
+22:39:13.196 node0  | send ELECTION to node3
+22:39:13.196 node2  | recv ELECTION from node1 -> reply OK
+22:39:13.197 node3  | recv ELECTION from node0 -> reply OK
+22:39:13.197 node3  | starting ELECTION (current leader=node3)
+22:39:13.197 node3  | send ELECTION to node4
+22:39:13.197 node1  | send ELECTION to node3
+22:39:13.198 node2  | recv COORDINATOR from node3 -> leader is node3
+22:39:13.198 node0  | send ELECTION to node4
+22:39:13.198 node3  | send COORDINATOR to node4
+22:39:13.198 node3  | *** I am the LEADER (node3) -> send COORDINATOR to all
+22:39:13.199 node3  | recv ELECTION from node2 -> reply OK
+22:39:13.199 node3  | starting ELECTION (current leader=node3)
+22:39:13.199 node3  | send COORDINATOR to node0
+22:39:13.200 node2  | send ELECTION to node4
+22:39:13.201 node3  | send ELECTION to node4
+22:39:13.200 node3  | recv ELECTION from node1 -> reply OK
+22:39:13.202 node0  | recv COORDINATOR from node3 -> leader is node3
+22:39:13.202 node1  | send ELECTION to node4
+22:39:13.202 node3  | *** I am the LEADER (node3) -> send COORDINATOR to all
+22:39:13.202 node3  | send COORDINATOR to node0
+22:39:13.203 node3  | send COORDINATOR to node1
+22:39:13.203 node0  | recv COORDINATOR from node3 -> leader is node3
+22:39:13.204 node1  | recv COORDINATOR from node3 -> leader is node3
+22:39:13.204 node3  | send COORDINATOR to node1
+22:39:13.204 node3  | send COORDINATOR to node2
+22:39:13.205 node1  | recv COORDINATOR from node3 -> leader is node3
+22:39:13.205 node2  | recv COORDINATOR from node3 -> leader is node3
+22:39:13.205 node3  | send COORDINATOR to node2
+22:39:13.206 node3  | send COORDINATOR to node4
+22:39:13.206 node2  | recv COORDINATOR from node3 -> leader is node3
+22:39:13.207 node3  | send COORDINATOR to node4
+22:39:13.272 TEST   | all survivors ['node0', 'node1', 'node2', 'node3'] agree: NEW LEADER = node3 2.96s after the kill [PASS, limit 10 s]
+22:39:13.272 TEST   | KILLING leader node3 (pid 222251) with SIGKILL
+22:39:16.191 node2  | LEADER node3 DETECTED AS FAILED
+22:39:16.191 node2  | starting ELECTION (current leader=node3)
+22:39:16.191 node2  | send ELECTION to node3
+22:39:16.192 node2  | send ELECTION to node4
+22:39:16.192 node2  | *** I am the LEADER (node2) -> send COORDINATOR to all
+22:39:16.192 node2  | send COORDINATOR to node0
+22:39:16.193 node0  | recv COORDINATOR from node2 -> leader is node2
+22:39:16.193 node1  | LEADER node3 DETECTED AS FAILED
+22:39:16.193 node1  | starting ELECTION (current leader=node3)
+22:39:16.193 node1  | send ELECTION to node2
+22:39:16.194 node2  | send COORDINATOR to node1
+22:39:16.194 node2  | recv ELECTION from node1 -> reply OK
+22:39:16.195 node2  | starting ELECTION (current leader=node2)
+22:39:16.195 node2  | send ELECTION to node3
+22:39:16.195 node1  | recv COORDINATOR from node2 -> leader is node2
+22:39:16.196 node2  | send ELECTION to node4
+22:39:16.196 node1  | send ELECTION to node3
+22:39:16.197 node1  | send ELECTION to node4
+22:39:16.197 node2  | send COORDINATOR to node3
+22:39:16.197 node2  | *** I am the LEADER (node2) -> send COORDINATOR to all
+22:39:16.197 node2  | send COORDINATOR to node0
+22:39:16.197 node2  | send COORDINATOR to node4
+22:39:16.198 node0  | recv COORDINATOR from node2 -> leader is node2
+22:39:16.199 node2  | send COORDINATOR to node1
+22:39:16.200 node1  | recv COORDINATOR from node2 -> leader is node2
+22:39:16.200 node2  | send COORDINATOR to node3
+22:39:16.201 node2  | send COORDINATOR to node4
+22:39:16.209 TEST   | all survivors ['node0', 'node1', 'node2'] agree: NEW LEADER = node2 2.93s after the kill [PASS, limit 10 s]

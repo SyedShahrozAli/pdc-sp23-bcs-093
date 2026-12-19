@@ -1,0 +1,62 @@
+{
+  "metrics": [
+    {
+      "roll": "SP23-BCS-093",
+      "workers": 1,
+      "runs_seconds": [
+        12.99,
+        12.28,
+        12.02
+      ],
+      "elapsed_seconds": 12.28,
+      "top_path": "/about",
+      "top_count": 63094
+    },
+    {
+      "roll": "SP23-BCS-093",
+      "workers": 2,
+      "runs_seconds": [
+        12.06,
+        12.02,
+        13.62
+      ],
+      "elapsed_seconds": 12.06,
+      "top_path": "/about",
+      "top_count": 63094
+    }
+  ],
+  "top_paths": [
+    [
+      "/about",
+      63094
+    ],
+    [
+      "/images/logo.png",
+      62771
+    ],
+    [
+      "/index.html",
+      62515
+    ],
+    [
+      "/favicon.ico",
+      62462
+    ],
+    [
+      "/checkout",
+      62439
+    ],
+    [
+      "/api/items",
+      62330
+    ],
+    [
+      "/login",
+      62304
+    ],
+    [
+      "/api/search",
+      62085
+    ]
+  ]
+}
